@@ -1,6 +1,6 @@
 # 🔁 Revisit Tracker
 
-![Total](https://img.shields.io/badge/Tracked-57-blue) ![Overdue](https://img.shields.io/badge/Overdue-19-red) ![Upcoming](https://img.shields.io/badge/Upcoming-38-brightgreen)
+![Total](https://img.shields.io/badge/Tracked-57-blue) ![Overdue](https://img.shields.io/badge/Overdue-18-red) ![Upcoming](https://img.shields.io/badge/Upcoming-39-brightgreen)
 
 Pick 2-3 🔴 problems from the top. Re-solve from a blank file — **no peeking at old code, pattern,
 or README.** Sorted by LeetCode problem number only, so topic order is effectively randomized —
@@ -35,7 +35,7 @@ recognizing the pattern cold is part of the exercise. Look the problem up by num
 |    152    | 12-10-2026  | 19-10-2026  |   🟢   |  🔁   | Prefix & suffix sweep, reset on zero        |
 |    160    | 22-10-2026  | 29-10-2026  |   🟢   |  🔁   | Length difference approach                  |
 |    167    | 12-09-2026  | 12-10-2026  |   🟢   |  📗   | Check by Dry Run                            |
-|    169    | 27-06-2026  | 30-06-2026  |   🔴   |  🆕   |                                             |
+|    169    | 08-12-2026  | 15-12-2026  |   🟢   |  🔁   | Boyer-Moore Voting Algorithm, O(1) space    |
 |    189    | 19-08-2026  | 26-08-2026  |   🟢   |  🔁   | k > length                                  |
 |    203    | 07-07-2026  | 10-07-2026  |   🔴   |  🆕   |                                             |
 |    206    | 23-10-2026  | 30-10-2026  |   🟢   |  🔁   | Iterative three pointers (prev, curr, nxt)  |
