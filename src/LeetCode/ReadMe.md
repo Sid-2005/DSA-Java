@@ -21,7 +21,7 @@ All solutions are implemented in **Java** and organized by algorithmic pattern u
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Arrays, Matrix, State Tracking | 🟡 Medium | `O(M*N)` / `O(1)` | [`73_Set_Matrix_Zeroes.java`](arrays_and_hashings/73_Set_Matrix_Zeroes.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Arrays, HashMap | 🟢 Easy | `O(N)` / `O(N)` | [`136_Single_Number.java`](arrays_and_hashings/136_Single_Number.java) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Arrays, Prefix & Suffix Products | 🟡 Medium | `O(N)` / `O(1)` | [`152_Maximum_Product_Subarray.java`](arrays_and_hashings/152_Maximum_Product_Subarray.java) |
-| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Arrays, HashMap | 🟢 Easy | `O(N)` / `O(N)` | [`169_Majority_Element.java`](arrays_and_hashings/169_Majority_Element.java) |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Boyer-Moore Voting Algorithm | 🟢 Easy | `O(N)` / `O(1)` | [`169_Majority_Element.java`](arrays_and_hashings/169_Majority_Element.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays, HashSet | 🟢 Easy | `O(N)` / `O(N)` | [`217_Contains_Duplicate.java`](src/arrays_and_hashings/217_Contains_Duplicate.java) |
 | 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Arrays, In-Place Marking | 🟡 Medium | `O(N)` / `O(1)` | [`442_Find_All_Duplicates_in_an_Array.java`](arrays_and_hashings/442_Find_All_Duplicates_in_an_Array.java) |
 | 2022 | [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | Arrays, Simulation | 🟢 Easy | `O(M*N)` / `O(M*N)`| [`2022_Convert_1D_Array_Into_2D_Array.java`](arrays_and_hashings/2022_Convert_1D_Array_Into_2D_Array.java) |
@@ -131,6 +131,7 @@ All solutions are implemented in **Java** and organized by algorithmic pattern u
 
 |  #  | Problem | Pattern / Concept Used  | Difficulty | Complexity (T / S) | File |
 | :-: | :---| :--- | :---: | :---: | :--- |
+|  20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack (ArrayDeque) | 🟢 Easy | `O(N)` / `O(N)` | [`20_Valid_Parentheses.java`](stacks/20_Valid_Parentheses.java) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Monotonic Stack, HashMap | 🟢 Easy | `O(N + M)` / `O(N)` | [`496_Next_Greater_Element_I.java`](stacks_Next_Greater_Element_I.java) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Monotonic Stack | 🟡 Medium | `O(N)` / `O(N)` | [`739_Daily_Temperatures.java`](stacks_Daily_Temperatures.java) |
 | 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Monotonic Stack (int[]) | 🟡 Medium | `O(1)` (Amortized) / `O(N)` | [`901_Online_Stock_Span.java`](stacks_Online_Stock_Span.java) |
