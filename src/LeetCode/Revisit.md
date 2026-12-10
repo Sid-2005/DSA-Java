@@ -41,7 +41,7 @@ recognizing the pattern cold is part of the exercise. Look the problem up by num
 |    206    | 23-10-2026  | 30-10-2026  |   🟢   |  🔁   | Iterative three pointers (prev, curr, nxt)  |
 |    209    | 28-07-2026  | 31-07-2026  |   🔴   |  🆕   |                                             |
 |    217    | 21-10-2026  | 28-10-2026  |   🟢   |  🔁   | Add to HashSet, check for false return      |
-|    226    | 17-07-2026  | 20-07-2026  |   🔴   |  🆕   |                                             |
+|    226    | 10-12-2026  | 17-12-2026  |   🟢   |  🔁   | Tree DFS recursion, swap left & right       |
 |    234    | 08-07-2026  | 11-07-2026  |   🔴   |  🆕   |                                             |
 |    238    | 07-10-2026  | 14-10-2026  |   🟢   |  🔁   | Two-pass prefix/suffix products, O(1) space |
 |    268    | 12-11-2026  | 19-11-2026  |   🟢   |  🔁   | Math (Gauss formula sum)                    |
